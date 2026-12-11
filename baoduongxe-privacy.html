@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính Sách Bảo Mật – CarCare – Bảo Dưỡng Xe (vn.phanhien.baoduongxe)</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #4f46e5; --warn-bg: #fffbeb; --warn-border: #fde68a; --border: #e2e8f0; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .container { max-width: 820px; margin: 32px auto; padding: 0 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; box-shadow: 0 4px 16px rgba(15,23,42,0.04); }
+    h1 { color: var(--accent); margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    .badge { display: inline-block; background: #eef2ff; color: var(--accent); padding: 4px 10px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+    .box-note { background: var(--warn-bg); border: 1px solid var(--warn-border); border-radius: 12px; padding: 14px 16px; margin-top: 12px; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <span class="badge">vn.phanhien.baoduongxe</span>
+      <h1>Chính Sách Bảo Mật / Privacy Policy</h1>
+      <p class="meta">
+        Ứng dụng: <strong>CarCare – Bảo Dưỡng Xe</strong> &bull;
+        Cập nhật lần cuối: <strong>11/12/2026</strong> &bull;
+        Liên hệ: <a href="mailto:phanhien80@gmail.com">phanhien80@gmail.com</a>
+      </p>
+
+      <h2>1. Lưu trữ cục bộ hoàn toàn (Offline-first – Không cần tài khoản)</h2>
+      <p>
+        Ứng dụng <strong>CarCare – Bảo Dưỡng Xe</strong> hoạt động theo mô hình ưu tiên ngoại tuyến, <strong>không yêu cầu tạo tài khoản</strong>, <strong>không chứa quảng cáo</strong> và không sử dụng trình theo dõi (analytics/tracking SDK).
+        Toàn bộ thông tin xe (tên xe, biển số bạn tự nhập, số Odometer, thông số pin EV/bình xăng), lịch bảo dưỡng kép Km &amp; Thời gian, chi phí vận hành (TCO), tuổi thọ phụ tùng, ví giấy tờ xe (Cavet, GPLX, bảo hiểm, ảnh lưu trong bộ nhớ riêng tư ứng dụng), lịch sử sửa chữa, lịch sử đổ xăng/sạc điện, đăng kiểm, vị trí đỗ xe và sổ tay HDSD đều được lưu trữ <strong>trực tiếp trên thiết bị của bạn</strong> (SQLite/Room và SharedPreferences).
+      </p>
+
+      <h2>2. Khóa sinh trắc học cục bộ (Tùy chọn)</h2>
+      <p>
+        Khi bạn bật tùy chọn khóa <strong>Ví Giấy Tờ Xe</strong> bằng vân tay, khuôn mặt hoặc mã PIN thiết bị, quá trình xác thực được xử lý hoàn toàn bởi hệ điều hành Android (<code>androidx.biometric.BiometricPrompt</code>). Ứng dụng không bao giờ truy cập, đọc hay lưu trữ dữ liệu sinh trắc học của bạn.
+      </p>
+
+      <h2>3. Tính năng Trợ lý AI Gemini &amp; Proxy AI (Hoàn toàn tùy chọn)</h2>
+      <p>
+        Nếu bạn chủ động sử dụng tính năng <strong>Chụp/Chọn ảnh quét AI</strong> (nhận diện hư hỏng, đọc Odometer, đọc hóa đơn), <strong>Hỏi Trợ Lý AI trong Sổ tay HDSD</strong> hoặc bấm <strong>Dự báo giá Xăng/Dầu AI Online</strong>:
+      </p>
+      <ul>
+        <li><strong>Dữ liệu được gửi đi:</strong> Chỉ bức ảnh, câu hỏi văn bản hoặc yêu cầu tra cứu tin tức dự báo giá xăng dầu tại thời điểm bạn bấm nút mới được truyền qua kết nối mã hóa <strong>HTTPS/TLS</strong> tới dịch vụ <strong>Google Gemini API</strong> (<code>generativelanguage.googleapis.com</code>) hoặc địa chỉ <strong>AI Proxy</strong> do chính bạn cấu hình.</li>
+        <li><strong>API Key / Proxy cá nhân:</strong> Nếu bạn nhập Gemini API Key cá nhân hoặc AI Proxy URL trong phần <em>Cài đặt</em>, cấu hình này chỉ được lưu cục bộ trong <code>SharedPreferences</code> trên thiết bị của bạn.</li>
+        <li><strong>Không tự động thu thập:</strong> Ứng dụng không tự ý quét thư viện ảnh hay gửi bất kỳ dữ liệu xe nào khi bạn không thao tác chức năng AI.</li>
+      </ul>
+
+      <h2>4. Đồng bộ giá xăng dầu &amp; Xuất Hồ sơ PDF</h2>
+      <ul>
+        <li><strong>Cập nhật giá xăng Petrolimex (Tùy chọn):</strong> Khi bạn bấm nút <em>"Cập nhật Petrolimex"</em> ở tab Nhiên Liệu, ứng dụng gửi yêu cầu HTTP GET công khai để tải bảng giá niêm yết tham khảo; không có bất kỳ thông tin cá nhân hay thông tin xe nào được gửi kèm.</li>
+        <li><strong>Xuất Hồ sơ lịch sử xe (.PDF) &amp; Sao lưu JSON:</strong> File PDF Passport và file sao lưu <code>CarCare_Backup_*.json</code> được tạo hoàn toàn ngoại tuyến ngay trên máy bạn và chỉ được lưu hoặc chia sẻ khi bạn chủ động chọn vị trí lưu thông qua Storage Access Framework (SAF) hoặc hộp thoại chia sẻ Android.</li>
+        <li><strong>Android Auto Backup:</strong> Khi thiết bị bật sao lưu hệ thống của Google, cơ sở dữ liệu ứng dụng được hệ điều hành mã hóa và sao lưu vào tài khoản Google cá nhân của chính bạn.</li>
+      </ul>
+
+      <h2>5. Quyền truy cập &amp; Tiện ích SOS / Đỗ xe</h2>
+      <ul>
+        <li><strong>Internet (<code>INTERNET</code>):</strong> Chỉ dùng khi bạn chủ động kích hoạt tính năng Trợ lý AI, bấm cập nhật giá nhiên liệu Petrolimex hoặc bấm mở liên kết ngoài tham khảo (ví dụ trang <code>csgt.vn</code>, Google Maps tìm vị trí đỗ xe hoặc Google AI Studio).</li>
+        <li><strong>Thông báo (<code>POST_NOTIFICATIONS</code> – Tùy chọn):</strong> Dùng bởi tiến trình nền <code>WorkManager</code> để gửi nhắc nhở cục bộ hằng ngày trên thiết bị khi sắp đến hạn bảo dưỡng (theo Km hoặc ngày), đăng kiểm hoặc giấy tờ xe. Bạn có thể tắt bất cứ lúc nào.</li>
+        <li><strong>Camera &amp; Ảnh:</strong> Ứng dụng sử dụng trình chụp ảnh hệ thống (<code>TakePicture</code>) và Android Photo Picker bảo mật; <strong>không</strong> yêu cầu quyền đọc toàn bộ bộ nhớ (<code>READ_EXTERNAL_STORAGE</code>).</li>
+        <li><strong>Gọi khẩn cấp (SOS) &amp; Đỗ xe:</strong> Nút gọi cứu hộ (113/114/115 hoặc hotline cá nhân) chỉ mở sẵn trình quay số mặc định của điện thoại (<code>ACTION_DIAL</code>) để bạn xác nhận cuộc gọi — ứng dụng <strong>không</strong> xin quyền tự động gọi điện hay quyền định vị GPS nền.</li>
+      </ul>
+
+      <h2>6. Miễn trừ trách nhiệm thông tin tham khảo</h2>
+      <div class="box-note">
+        <p style="margin:0;">
+          Ứng dụng được xây dựng bởi nhà phát triển độc lập, <strong>không thuộc và không đại diện cho Cục Đăng kiểm Việt Nam, Cục CSGT hay bất kỳ cơ quan nhà nước nào</strong>.
+          Các thông tin chu kỳ đăng kiểm, mức phạt tham khảo, hướng dẫn kỹ thuật, tuổi thọ phụ tùng và bảng giá nhiên liệu chỉ mang tính hỗ trợ tra cứu; người dùng vui lòng đối chiếu theo quy định hiện hành trên cổng thông tin chính thức (<code>vr.org.vn</code>, <code>csgt.vn</code>) và sổ tay chính hãng của nhà sản xuất xe.
+        </p>
+      </div>
+
+      <h2>7. Xóa dữ liệu &amp; Quyền riêng tư trẻ em</h2>
+      <ul>
+        <li><strong>Xóa dữ liệu:</strong> Nhà phát triển không lưu giữ bất kỳ bản sao dữ liệu nào của bạn trên máy chủ riêng. Bạn có thể xóa từng xe/hạng mục trong ứng dụng, hoặc xóa toàn bộ dữ liệu ngay lập tức bằng cách xóa dữ liệu ứng dụng trong Cài đặt Android / gỡ cài đặt ứng dụng.</li>
+        <li><strong>Trẻ em:</strong> Ứng dụng không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập thông tin cá nhân của trẻ em.</li>
+      </ul>
+
+      <h2>8. Liên hệ</h2>
+      <p>
+        Mọi thắc mắc về Chính sách bảo mật hoặc góp ý cho <strong>CarCare – Bảo Dưỡng Xe</strong>, vui lòng liên hệ:
+        <a href="mailto:phanhien80@gmail.com">phanhien80@gmail.com</a>.
+      </p>
+
+      <hr />
+
+      <h2>English Summary (Privacy Policy)</h2>
+      <p>
+        <strong>CarCare – Bảo Dưỡng Xe</strong> (<code>vn.phanhien.baoduongxe</code>) is an offline-first, ad-free vehicle maintenance, TCO analytics, and digital glovebox app.
+        No account registration is required, and no analytics or ad tracking SDKs are included.
+      </p>
+      <ul>
+        <li><strong>Local Storage &amp; Biometric Lock:</strong> All vehicle profiles (fuel &amp; EV), maintenance schedules, TCO expenses, part lifespan records, digital glovebox documents, inspection dates, and home widget data are stored locally on your device. Optional biometric lock is handled strictly by Android's <code>BiometricPrompt</code> without accessing raw biometric data.</li>
+        <li><strong>Optional Gemini AI / Proxy &amp; Fuel Sync:</strong> Only when you explicitly tap an AI scan or Q&amp;A action is the selected photo or prompt transmitted over HTTPS/TLS to Google Gemini API (or your custom AI proxy URL). Public fuel price sync fetches Petrolimex pricing without uploading personal data.</li>
+        <li><strong>SOS Dialer &amp; PDF Export:</strong> Emergency dialing uses standard Android <code>ACTION_DIAL</code> without background call/location permissions. PDF vehicle history reports are generated locally on-device.</li>
+        <li><strong>Disclaimer:</strong> Developed independently and not affiliated with any government agency.</li>
+        <li><strong>Contact:</strong> <a href="mailto:phanhien80@gmail.com">phanhien80@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
