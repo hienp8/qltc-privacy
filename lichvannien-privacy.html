@@ -46,7 +46,8 @@
 
       <h2>3. Quyền ứng dụng yêu cầu và mục đích sử dụng</h2>
       <ul>
-        <li><strong>Quyền Lịch (<code>READ_CALENDAR</code>, <code>WRITE_CALENDAR</code> – Tùy chọn):</strong> Chỉ được yêu cầu khi bạn chủ động bấm đồng bộ để tạo sự kiện nhắc ngày giỗ vào ứng dụng Lịch trên thiết bị.</li>
+        <li><strong>Quyền Lịch (<code>READ_CALENDAR</code>, <code>WRITE_CALENDAR</code> – Tùy chọn):</strong> Chỉ được yêu cầu khi bạn chủ động bấm đồng bộ ngày giỗ vào Lịch máy hoặc chọn hiển thị sự kiện Google/Lịch thiết bị trong Agenda Widget (xử lý hoàn toàn cục bộ trên máy).</li>
+        <li><strong>Quyền Danh bạ (<code>READ_CONTACTS</code> – Tùy chọn):</strong> Chỉ được yêu cầu khi bạn bật tùy chọn hiển thị ngày sinh nhật theo danh bạ trên Agenda Widget. Dữ liệu chỉ được đọc trực tiếp trên thiết bị để nhắc sinh nhật và không gửi ra ngoài.</li>
         <li><strong>Quyền Thông báo (<code>POST_NOTIFICATIONS</code> – Tùy chọn):</strong> Dùng để hiển thị nhắc nhở cục bộ (offline trên máy) cho ngày giỗ, mồng 1, ngày rằm, chuyển Tiết Khí và Giờ Hoàng Đạo.</li>
         <li><strong>Internet &amp; Vị trí gần đúng (<code>INTERNET</code>, <code>ACCESS_COARSE_LOCATION</code> – Tùy chọn):</strong> Chỉ dùng khi bạn xem dự báo thời tiết thực tế (gửi tọa độ thành phố bạn chọn hoặc tọa độ gần đúng khi bạn cấp quyền qua kết nối mã hóa HTTPS tới dịch vụ thời tiết Open-Meteo để lấy nhiệt độ/thời tiết tức thời, không lưu trữ lâu dài và không gắn với danh tính cá nhân).</li>
         <li><strong>Cảm biến từ kế / gia tốc kế:</strong> Dùng cho tính năng La bàn Phong Thủy ngay trên thiết bị, không thu thập hay truyền dữ liệu cảm biến ra ngoài.</li>
@@ -77,7 +78,7 @@
       </p>
       <ul>
         <li><strong>Optional On-Device Google Account Selection:</strong> Users may optionally select a Google account on their device to personalize their local profile and label backups. No password is requested and account info remains stored locally on the device.</li>
-        <li><strong>Optional Permissions:</strong> Calendar (<code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code>) for syncing family anniversaries to the device calendar; Notifications (<code>POST_NOTIFICATIONS</code>) for local offline reminders (anniversaries, lunar 1st/15th, solar terms, auspicious hours); Approximate Location (<code>ACCESS_COARSE_LOCATION</code>) &amp; <code>INTERNET</code> solely for fetching real-time weather forecasts over HTTPS via Open-Meteo (ephemerally processed for the current forecast request).</li>
+        <li><strong>Optional Permissions:</strong> Calendar (<code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code>) for syncing family anniversaries to the device calendar and displaying device calendars on the Agenda Widget locally; Contacts (<code>READ_CONTACTS</code>) solely on-device when the user enables Contact Birthdays in the Agenda Widget; Notifications (<code>POST_NOTIFICATIONS</code>) for local offline reminders (anniversaries, lunar 1st/15th, solar terms, auspicious hours); Approximate Location (<code>ACCESS_COARSE_LOCATION</code>) &amp; <code>INTERNET</code> solely for fetching real-time weather forecasts over HTTPS via Open-Meteo (ephemerally processed for the current forecast request).</li>
         <li><strong>Local &amp; Google Drive Backup:</strong> Supports manual <code>.json</code> export/import and sharing directly to the user&apos;s device storage or personal Google Drive via Android system pickers, as well as Android Auto Backup.</li>
         <li><strong>Contact:</strong> <a href="mailto:phanhien80@gmail.com">phanhien80@gmail.com</a></li>
       </ul>
